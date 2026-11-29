@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7c8e4">
+<title>Happy Birthday, Urwa Asif! 💗</title>
+<style>
+:root{--pink:#ff78b7;--pink2:#ffd0e8;--purple:#9c79df;--deep:#65418e;--ink:#50375e;--cream:#fff9fd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;background:linear-gradient(145deg,#fff5fb,#f4edff 55%,#ffeaf5);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.float{position:absolute;bottom:-50px;opacity:.45;animation:rise linear infinite;color:#e77db5}
+@keyframes rise{to{transform:translateY(-115vh) rotate(360deg);opacity:0}}
+main{position:relative;z-index:1}
+section{padding:76px 20px;max-width:980px;margin:auto;text-align:center}
+.hero{min-height:100svh;display:grid;place-items:center;padding:35px 18px}
+.hero-card,.panel{width:min(100%,780px);background:#ffffffc9;border:1px solid #fff;box-shadow:0 18px 60px #a77dbb24;border-radius:32px;padding:clamp(24px,5vw,52px);backdrop-filter:blur(12px)}
+.eyebrow{letter-spacing:.18em;text-transform:uppercase;font-size:.75rem;color:#a36bc0;font-weight:800}
+h1{font-size:clamp(2.7rem,8vw,5.5rem);line-height:.98;margin:16px 0;color:#a24f9b}
+h1 span{display:block;color:#df6fa9}
+h2{font-size:clamp(2rem,5vw,3rem);color:#995aab;margin:0 0 14px}
+p{line-height:1.75}
+.subtitle{font-size:1.08rem;max-width:550px;margin:18px auto 28px}
+.pill{display:inline-block;background:#fff0f8;color:#a44c8b;border-radius:99px;padding:9px 16px;font-size:.88rem;font-weight:700}
+.btn{padding:14px 23px;border-radius:999px;color:white;background:linear-gradient(100deg,#ed7eaf,#9c79df);box-shadow:0 9px 22px #bd7ebd44;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px);filter:saturate(1.1)}
+.btn.secondary{background:#fff;color:#985caa;border:1px solid #efd8f0;box-shadow:none}
+.small{font-size:.9rem;color:#8c7297}
+.countdown{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:28px 0}
+.time{min-width:83px;background:#fff;border:1px solid #f6dced;border-radius:20px;padding:14px 10px;box-shadow:0 8px 20px #c98bb51a}
+.time b{display:block;font-size:2rem;color:#a45ba9}
+.time span{font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:#9d7da4}
+.cake-wrap{margin:30px auto 18px;width:220px;height:205px;position:relative}
+.cake{position:absolute;bottom:8px;left:20px;width:180px;height:105px;border-radius:18px 18px 25px 25px;background:linear-gradient(#ffb6d7 0 22%,#fff1f8 22% 32%,#e98ab9 32% 100%);box-shadow:inset 0 -9px #d66caa,0 13px 20px #bd77a744}
+.cake:before{content:"";position:absolute;top:-20px;left:0;width:180px;height:38px;border-radius:50%;background:#fff0f8;border:4px solid #f4a9ce}
+.cake:after{content:"";position:absolute;top:13px;left:15px;width:150px;height:12px;border-radius:50%;background:#f7c2dc}
+.candle{position:absolute;bottom:112px;left:105px;width:11px;height:48px;border-radius:5px;background:repeating-linear-gradient(45deg,#fff 0 6px,#c7a4f2 6px 11px);z-index:2}
+.flame{position:absolute;bottom:160px;left:102px;width:17px;height:24px;border-radius:60% 40% 60% 40%;background:#ffb52e;box-shadow:0 0 22px #ffb52e;transform:rotate(10deg);animation:flicker .7s infinite alternate;z-index:3}
+@keyframes flicker{to{transform:rotate(-9deg) scale(.85);opacity:.8}}
+.cake.off .flame{display:none}
+.cake.off .candle{opacity:.45}
+.gift{font-size:5rem;display:inline-block;transition:.5s;filter:drop-shadow(0 10px 10px #a879b344)}
+.gift.open{transform:rotate(-15deg) scale(1.25)}
+.hidden{display:none!important}
+.letter{background:linear-gradient(145deg,#fff,#fff5fb);border:1px solid #f3d9eb;border-radius:24px;padding:26px;text-align:left;max-width:650px;margin:24px auto;box-shadow:0 12px 30px #b88ab51a}
+.letter p{white-space:pre-line}
+.quiz{max-width:620px;margin:20px auto;text-align:left;background:#fff;border-radius:24px;padding:24px}
+.quiz button.choice{display:block;width:100%;text-align:left;margin:9px 0;padding:13px 16px;background:#fbf2ff;border:1px solid #eedcf5;border-radius:14px;color:#674b78}
+.quiz button.choice:hover{background:#f8e4f2}
+#quizFeedback{font-weight:800;min-height:28px;color:#a14f9b}
+.final{font-size:clamp(1.5rem,4vw,2.5rem);font-weight:900;color:#a34f9e;line-height:1.4}
+footer{padding:30px 15px 55px;text-align:center;color:#987da2;font-size:.85rem}
+.spark{position:fixed;z-index:5;pointer-events:none;font-size:18px;animation:burst 1.5s ease-out forwards}
+@keyframes burst{to{transform:translate(var(--x),var(--y)) rotate(500deg) scale(.1);opacity:0}}
+@media(max-width:520px){section{padding:55px 16px}.hero-card,.panel{border-radius:25px}.time{min-width:68px}.time b{font-size:1.6rem}}
+</style>
+</head>
+<body>
+<div id="sky"></div>
+<main>
+<section class="hero">
+ <div class="hero-card">
+  <div class="eyebrow">A little world made just for you ✨</div>
+  <div style="font-size:2.2rem;margin:12px">🎀 💗 🦋</div>
+  <h1>Happy Birthday,<span>Urwa Asif</span></h1>
+  <div class="pill">aka Ms. Baddie 👑</div>
+  <p class="subtitle">Someone as special as you deserves more than an ordinary birthday wish. So, here's a little surprise made with lots of love, smiles, and friendship.</p>
+  <button class="btn" onclick="document.querySelector('#count').scrollIntoView({behavior:'smooth'})">Open your birthday surprise 💌</button>
+  <p class="small">Made with care by Kartar Singh</p>
+ </div>
+</section>
+
+<section id="count">
+ <div class="panel">
+  <div class="eyebrow">The countdown to your special day</div>
+  <h2>It's almost your day! 💕</h2>
+  <p id="countMessage">Counting down to November 30, 2026</p>
+  <div class="countdown" id="timer">
+   <div class="time"><b id="days">--</b><span>Days</span></div>
+   <div class="time"><b id="hours">--</b><span>Hours</span></div>
+   <div class="time"><b id="mins">--</b><span>Minutes</span></div>
+   <div class="time"><b id="secs">--</b><span>Seconds</span></div>
+  </div>
+  <p class="small">No matter what the clock says, you deserve to feel celebrated every day. 🌷</p>
+ </div>
+</section>
+
+<section>
+ <div class="panel">
+  <div class="eyebrow">Make a birthday wish</div>
+  <h2>A cake just for you 🎂</h2>
+  <div class="cake-wrap"><div class="flame" id="flame"></div><div class="candle"></div><div class="cake" id="cake"></div></div>
+  <p id="cakeText">Close your eyes, make a wish, and tap the button to blow out the candle!</p>
+  <button class="btn" id="blow">Blow out the candle ✨</button>
+ </div>
+</section>
+
+<section>
+ <div class="panel">
+  <div class="eyebrow">A tiny surprise</div>
+  <h2>Something is waiting for you 🎁</h2>
+  <div class="gift" id="gift">🎁</div>
+  <p id="giftText">There's a little birthday magic inside. Ready?</p>
+  <button class="btn" id="openGift">Open your gift 💝</button>
+ </div>
+</section>
+
+<section id="letter">
+ <div class="eyebrow">A note from the heart</div>
+ <h2>Dear Urwa, 💌</h2>
+ <div class="letter">
+  <p>Happy Birthday, Urwa Asif! 💗
+
+  I hope your day is filled with the kind of happiness that stays with you long after the candles are blown out. You deserve love, laughter, peace, and every beautiful thing life has to offer.
+
+  Keep being your bold, beautiful, unapologetically iconic self — our very own Ms. Baddie. Never let the world dim your sparkle or make you doubt how special you are.
+
+  May this new chapter bring you exciting opportunities, unforgettable memories, and countless reasons to smile. Whatever life brings, I hope you always remember that you matter and that your presence makes a difference.
+
+  Have the happiest birthday. Keep shining, keep smiling, and keep being YOU.
+
+  With lots of warm wishes,
+  Kartar Singh 💜</p>
+ </div>
+ <button class="btn secondary" onclick="celebrate()">Send a shower of wishes 🎉</button>
+</section>
+
+<section>
+ <div class="panel">
+  <div class="eyebrow">Let's see how well you know this page</div>
+  <h2>Birthday mini quiz 🦋</h2>
+  <div class="quiz">
+   <p id="question" style="font-weight:800">Who is today's birthday queen?</p>
+   <div id="choices">
+    <button class="choice" onclick="answer(false)">The Queen of England 👑</button>
+    <button class="choice" onclick="answer(true)">Urwa Asif — Ms. Baddie 💅</button>
+    <button class="choice" onclick="answer(false)">A random celebrity 🌟</button>
+   </div>
+   <div id="quizFeedback"></div>
+   <button class="btn secondary hidden" id="nextQ" onclick="nextQuestion()">Next question →</button>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="panel">
+  <div class="eyebrow">One last thing...</div>
+  <h2>Before you go 💞</h2>
+  <p class="final">The world got a little brighter the day you were born. Happy Birthday, Ms. Baddie! 🌷</p>
+  <p>May your smile stay unstoppable, your dreams grow bigger, and your heart always find reasons to be happy.</p>
+  <button class="btn" onclick="finalSurprise()">Tap for your final surprise 💖</button>
+  <p id="finalMessage" class="final hidden">You are one of a kind, Urwa. Keep slaying, birthday queen! 👑✨</p>
+ </div>
+</section>
+</main>
+<footer>Made with 💗 by Kartar Singh · For Urwa Asif, November 30, 2026</footer>
+
+<audio id="music" loop>
+ <!-- Add a music file named birthday-song.mp3 beside this HTML file to use your chosen song. -->
+ <source src="birthday-song.mp3" type="audio/mpeg">
+</audio>
+<script>
+const sky=document.getElementById('sky');
+for(let i=0;i<24;i++){const s=document.createElement('span');s.className='float';s.textContent=['♡','✦','✿','♥','୨୧'][i%5];s.style.left=Math.random()*100+'%';s.style.animationDuration=(9+Math.random()*12)+'s';s.style.animationDelay=(-Math.random()*18)+'s';s.style.fontSize=(15+Math.random()*20)+'px';sky.appendChild(s)}
+const target=new Date('2026-11-30T00:00:00+05:30').getTime();
+function tick(){let diff=target-Date.now();if(diff<=0){document.getElementById('countMessage').textContent='It is your special day! HAPPY BIRTHDAY! 🎉';diff=0}const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('mins').textContent=m;document.getElementById('secs').textContent=s}
+tick();setInterval(tick,1000);
+document.getElementById('blow').onclick=()=>{document.getElementById('cake').classList.add('off');document.getElementById('flame').style.display='none';document.getElementById('cakeText').textContent='Wish made! May it come true in the most beautiful way. 💗';document.getElementById('blow').textContent='Wish sent 💫';celebrate()};
+document.getElementById('openGift').onclick=()=>{document.getElementById('gift').classList.add('open');document.getElementById('gift').textContent='💐';document.getElementById('giftText').textContent='Surprise! A bouquet of virtual flowers and a reminder that you deserve all the beautiful things. 🌸';document.getElementById('openGift').textContent='Gift opened 💝';celebrate()};
+function celebrate(){for(let i=0;i<65;i++){const e=document.createElement('span');e.className='spark';e.textContent=['💗','✨','🎉','🌸','💜','⭐'][Math.floor(Math.random()*6)];e.style.left=(40+Math.random()*20)+'vw';e.style.top=(35+Math.random()*30)+'vh';e.style.setProperty('--x',(Math.random()*500-250)+'px');e.style.setProperty('--y',(Math.random()*-550-80)+'px');document.body.appendChild(e);setTimeout(()=>e.remove(),1600)}}
+const qs=[['Who is today’s birthday queen?',['The Queen of England 👑','Urwa Asif — Ms. Baddie 💅','A random celebrity 🌟'],1],['What should Urwa never stop doing?',['Being her amazing self ✨','Hiding her sparkle','Forgetting to smile'],0],['What does she deserve this year?',['Only boring days','Happiness, love and big dreams 💗','More homework'],1]];
+let qi=0;
+function renderQ(){document.getElementById('question').textContent=qs[qi][0];document.getElementById('choices').innerHTML=qs[qi][1].map((c,i)=>`<button class="choice" onclick="answer(${i===qs[qi][2]})">${c}</button>`).join('');document.getElementById('quizFeedback').textContent='';document.getElementById('nextQ').classList.add('hidden')}
+function answer(ok){document.getElementById('quizFeedback').textContent=ok?'Correct! You know the birthday vibes. 💗':'Not quite! Try again, birthday bestie. 😊';if(ok)document.getElementById('nextQ').classList.remove('hidden')}
+function nextQuestion(){qi++;if(qi>=qs.length){document.getElementById('question').textContent='You completed the birthday quiz!';document.getElementById('choices').innerHTML='';document.getElementById('quizFeedback').textContent='You are officially a birthday superstar! 🌟';document.getElementById('nextQ').classList.add('hidden')}else renderQ()}
+function finalSurprise(){document.getElementById('finalMessage').classList.remove('hidden');celebrate();document.getElementById('finalMessage').scrollIntoView({behavior:'smooth',block:'center'})}
+document.getElementById('music').volume=.35;
+document.addEventListener('click',function startMusic(){const a=document.getElementById('music');a.play().catch(()=>{});document.removeEventListener('click',startMusic)},{once:true});
+</script>
+</body>
+</html>
